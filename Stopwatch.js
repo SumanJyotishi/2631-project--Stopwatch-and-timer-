@@ -1,6 +1,6 @@
 const display = document.querySelector(".display");
         const start = document.querySelector(".start");
-        const Stop = document.getElementsByClassName("stop");
+        const stop = document.querySelector(".stop");
         const reset = document.querySelector(".reset");
         const laps = document.querySelector(".flag");
         const list = document.querySelector("ul");
@@ -41,7 +41,7 @@ const display = document.querySelector(".display");
 
         })
 
-        Stop.addEventListener("click", () => {
+        stop.addEventListener("click", () => {
             clearInterval(flag);
 
             flag = null;
@@ -52,7 +52,7 @@ const display = document.querySelector(".display");
             seconds = 0;
             minutes = 0;
             hour = 0;
-
+            clearInterval(flag);
             flag = null;
             list.innerText="";
             updateTimer();
